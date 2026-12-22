@@ -7,7 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-Data Scientist at OCBC AI Lab, working on Document AI and NLP. Student of Nanyang Technological University, Major in Computer Control & Automation, My research interests include Medical Imaging, Computer Vision, Natural Language Processing and Parallel Computing.
+Data Scientist at Bank, working on Document AI and NLP. Student of Nanyang Technological University, Major in Computer Control & Automation, My research interests include Medical Imaging, Computer Vision, Natural Language Processing and Parallel Computing.
 
 Click [here](https://lesliewongcv.github.io/talkmap.html) to see where I've been for School and Lab visiting.   
 
@@ -48,8 +48,8 @@ Intern
 Work
 ======  
   * Data Scientist  
-    [OCBC AI Lab](https://www.ocbc.com), Singapore, Jun 2022 - present  
-    * Productionized VLM-based document extraction pipelines (invoice, term sheet, classification) on OCBC LLM Cluster with an end-user UI, rolled out company-wide; ~92–95% accuracy across 3 business units.  
+    Bank, Singapore, Jun 2022 - present  
+    * Productionized VLM-based document extraction pipelines (invoice, term sheet, classification) on the in-house LLM cluster with an end-user UI, rolled out company-wide; ~92–95% accuracy across 3 business units.  
     * Sole contributor in designing and deploying a vLLM/SGLang + LiteLLM inference stack on GPU cluster, enabling day-1 LLM/VLM model support for internal business units company-wide.  
     * Led OCR-based key field extraction from 2M+ historical KYC scanned documents using Qwen3.6 and PaddleOCR, contributing structured data to support a Client Lifetime Management system.  
     * Built NLP model services for Group Legal & Compliance (NER-based term labelling, 5+ FTEs saved) and Treasury Operations (MiniLM SWIFT message classification integrated with PEGA, 3 FTEs saved).  
