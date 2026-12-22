@@ -1,5 +1,5 @@
 ---
-title: 'ACL 2026 (San Diego): A Multistage Extraction Pipeline for Long Scanned Financial Documents'
+title: 'ACL 2026: Extracting Data from Long Scanned Financial Documents'
 date: 2026-07-07
 permalink: /posts/2026/7/acl-2026-industry-track/
 categories:
@@ -11,11 +11,9 @@ tags:
   - VLM
 location: "San Diego, U.S."
 ---
-<!-- PHOTO(cover): ACL venue overall shot -> /images/acl2026/venue.jpg
 <div align = 'center'>
-<img src='/images/acl2026/venue.jpg' width = "600" >
+<img src='/images/acl2026/venue.jpg' width = "420" >
 </div>
--->
 
 Our paper **A Multistage Extraction Pipeline for Long Scanned Financial Documents: An Empirical Study in Industrial KYC Workflows** appeared in the Industry Track of the 64th Annual Meeting of the Association for Computational Linguistics (ACL 2026, July 2-7, San Diego).
 It is in *Proceedings of ACL 2026, Volume 6: Industry Track*, pp. 1419-1433. [Paper on ACL Anthology](https://aclanthology.org/2026.acl-industry.99/).
@@ -56,10 +54,16 @@ Terminology varies across documents (revenue, income, sales), which can break re
 
 ## At the conference
 
-<!-- TODO(Yushuo): 1-3 paragraphs in your own words: poster or oral? who you talked to, questions people asked, talks you liked, anything surprising. -->
+We presented the paper as a poster, at board C34. The session was busy, and it was good to walk people through the pipeline in person and hear from others working on long, messy documents in industry.
 
-<!-- PHOTO: poster / presentation -> /images/acl2026/poster.jpg -->
-<!-- PHOTO: venue / sessions -> /images/acl2026/session.jpg -->
-<!-- PHOTO: you at the conference -> /images/acl2026/me.jpg -->
+<div align = 'center'>
+<img src='/images/acl2026/poster-full.jpg' width = "600" >
+<br><em>The poster.</em>
+</div>
+
+<div align = 'center'>
+<img src='/images/acl2026/poster.jpg' width = "330" >
+<img src='/images/acl2026/me.jpg' width = "330" >
+</div>
 
 The conference social event was held aboard the USS Midway, which gets its own [short post](/posts/2026/7/acl-2026-uss-midway/).

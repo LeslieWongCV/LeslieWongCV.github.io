@@ -1,5 +1,5 @@
 ---
-title: 'DocInsights @ EMNLP 2026 (Budapest): Calibrated Confidence for Document STP, and a Dr.DocBench Shared Task Paper'
+title: 'DocInsights @ EMNLP 2026: Two Papers in Budapest'
 date: 2026-10-29
 permalink: /posts/2026/10/docinsights-emnlp-2026/
 categories:
@@ -11,11 +11,10 @@ tags:
   - VLM
 location: "Budapest, Hungary"
 ---
-<!-- PHOTO(cover): workshop room or Budapest skyline -> /images/emnlp2026/cover.jpg
 <div align = 'center'>
-<img src='/images/emnlp2026/cover.jpg' width = "600" >
+<img src='/images/emnlp2026/cover.jpg' width = "315" >
+<br><em>EMNLP 2026 at HUNGEXPO, Budapest.</em>
 </div>
--->
 
 The **DocInsights 2026** workshop (Workshop on Document Intelligence and Understanding), co-located with EMNLP 2026, was held on **October 29, 2026 in Budapest**, Hungary. We had two papers there.
 
@@ -30,17 +29,38 @@ We build a **decomposed confidence score from three channels: perception, layout
 - AUROC rises from **0.54-0.74** for the VLMs' native confidence signals to **0.90-0.99**.
 - At a target error of 10% or less, native VLM confidence auto-approved only **0.1%-7.0%** of fields, while our method auto-approved **49-72%** and kept the error of accepted fields at or below the target.
 
+<div align = 'center'>
+<img src='/images/emnlp2026/docinsights-poster.jpg' width = "600" >
+<br><em>The poster.</em>
+</div>
+
 ## 2. Dr.DocBench shared task paper
 
 **Image Fidelity and VLM Ensemble for Expert-Level Single-Page Document Parsing on Dr.DocBench.** This is the system description for our entry in the Dr.DocBench Challenge, which ended up in third place. The technical write-up is in a [separate post](/posts/2026/10/drdocbench-third-place/).
 
 ## At the workshop
 
-<!-- TODO(Yushuo): your impressions: the room (Room F3), who presented (Yuxuan Han presented both papers), questions from the audience, favourite talks/posters, the Dr.DocBench winners announcement. -->
+The workshop ran in Room F3. We presented both papers, with a talk in the workshop session and at the poster session, and the Dr.DocBench winners, including our third place, were announced at the same workshop.
 
-<!-- PHOTO: presentation / slides -> /images/emnlp2026/talk.jpg -->
-<!-- PHOTO: workshop room -> /images/emnlp2026/room.jpg -->
-<!-- PHOTO: team photo -> /images/emnlp2026/team.jpg -->
-<!-- PHOTO: Budapest -> /images/emnlp2026/budapest.jpg -->
+<div align = 'center'>
+<img src='/images/emnlp2026/talk.jpg' width = "330" >
+<img src='/images/emnlp2026/poster-session.jpg' width = "330" >
+</div>
 
-Proceedings are on the ACL Anthology as [2026.docinsights-1](https://aclanthology.org/volumes/2026.docinsights-1/). After the workshop I stayed on for some sightseeing; see [Vienna & Budapest](/posts/2026/11/vienna-budapest/).
+<div align = 'center'>
+<img src='/images/emnlp2026/badge.jpg' width = "330" >
+</div>
+
+One evening we took a boat along the Danube, past the Budapest University of Technology and under a floodlit Buda Castle.
+
+<div align = 'center'>
+<img src='/images/emnlp2026/team.jpg' width = "330" >
+<img src='/images/emnlp2026/danube-night.jpg' width = "330" >
+</div>
+
+<div align = 'center'>
+<img src='/images/emnlp2026/budapest.jpg' width = "330" >
+<br><em>Matthias Church and the Danube, from above.</em>
+</div>
+
+Proceedings are on the ACL Anthology as [2026.docinsights-1](https://aclanthology.org/volumes/2026.docinsights-1/). Around the conference I also travelled a little; see [The Wolfgangsee, Vienna and Budapest](/posts/2026/11/vienna-budapest/).

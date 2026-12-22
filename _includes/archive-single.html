@@ -12,6 +12,34 @@
   {% assign title = post.title %}
 {% endif %}
 
+{% if post.collection == 'posts' and include.type != 'grid' %}
+{% assign thumb = nil %}
+{% assign parts = post.content | split: '<img src=' %}
+{% if parts.size > 1 %}
+  {% assign rest = parts[1] %}
+  {% assign q = rest | slice: 0 %}
+  {% assign thumb = rest | remove_first: q | split: q | first %}
+{% endif %}
+{% assign body = post.content | strip %}
+{% assign head = body | slice: 0, 4 %}
+{% if head == '<div' %}
+  {% assign first = body | split: '</div>' | first %}
+  {% assign body = body | remove_first: first | remove_first: '</div>' %}
+{% endif %}
+{% assign summary = body | replace: '</', ' </' | strip_html | normalize_whitespace | strip | truncatewords: 32 %}
+<div class="list__item">
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <a class="post-row" href="{{ base_path }}{{ post.url }}" rel="permalink">
+      <div class="post-row__body">
+        <p class="post-row__meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>{% if post.location %} · {{ post.location }}{% endif %}</p>
+        <h2 class="post-row__title" itemprop="headline">{{ title }}</h2>
+        {% if summary != "" %}<p class="post-row__excerpt" itemprop="description">{{ summary }}</p>{% endif %}
+      </div>
+      {% if thumb %}<div class="post-row__thumb"><img src="{{ thumb }}" alt="" loading="lazy"></div>{% endif %}
+    </a>
+  </article>
+</div>
+{% else %}
 <div class="{{ include.type | default: "list" }}__item">
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
     {% if include.type == "grid" and teaser %}
@@ -62,3 +90,4 @@
 
   </article>
 </div>
+{% endif %}

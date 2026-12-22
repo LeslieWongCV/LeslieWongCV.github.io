@@ -9,7 +9,6 @@ tags:
   - Career
 location: "Singapore"
 ---
-<!-- TODO(Yushuo): optional cover photo, e.g. <div align='center'><img src='/images/2026/cover.jpg' width="500"></div> -->
 
 This blog went quiet after August 2022. Here is a short catch-up on what happened since, and what to expect next.
 
@@ -29,8 +28,8 @@ Most of my day-to-day work is internal, so I can't write about it here. What I *
 
 ## And some travel
 
-Two conferences came with two trips: a Highway 1 road trip after ACL in California, and Vienna and Budapest after EMNLP.
-Photos and notes are in the [Highway 1 post](/posts/2026/7/california-highway-1/) and the [Vienna & Budapest post](/posts/2026/11/vienna-budapest/).
+Two conferences came with two trips: a Highway 1 road trip after ACL in California, and the Austrian lakes, Vienna and Budapest around EMNLP.
+Photos and notes are in the [Highway 1 post](/posts/2026/7/california-highway-1/) and the [Wolfgangsee, Vienna & Budapest post](/posts/2026/11/vienna-budapest/).
 
 ## What's next
 
